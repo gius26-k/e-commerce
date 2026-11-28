@@ -1,9 +1,9 @@
 {
   "routes": {
-    "/e-commerce/dist/ricambi-pesanti/browser": {},
-    "/e-commerce/dist/ricambi-pesanti/browser/categorie": {},
-    "/e-commerce/dist/ricambi-pesanti/browser/chi-siamo": {},
-    "/e-commerce/dist/ricambi-pesanti/browser/contatti": {},
-    "/e-commerce/dist/ricambi-pesanti/browser/marchi": {}
+    "/e-commerce": {},
+    "/e-commerce/categorie": {},
+    "/e-commerce/chi-siamo": {},
+    "/e-commerce/contatti": {},
+    "/e-commerce/marchi": {}
   }
 }

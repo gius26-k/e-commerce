@@ -5,7 +5,7 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
-    "build:pages": "ng build --base-href /e-commerce/dist/ricambi-pesanti/browser/",
+    "build:pages": "ng build --base-href /e-commerce/",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:ricambi-pesanti": "node dist/ricambi-pesanti/server/server.mjs"

@@ -40,3 +40,7 @@ Le regole sono in `src/app/app.routes.server.ts`; i metadati delle pagine static
 npm run build
 npm test
 ```
+
+## Pubblicazione GitHub Pages
+
+Il workflow `.github/workflows/static.yml` pubblica il contenuto di `dist/ricambi-pesanti/browser` alla radice del sito `https://gius26-k.github.io/e-commerce/`. Per questo la build usa `/e-commerce/` come base href; i percorsi delle immagini sono relativi e quindi seguono la stessa base.

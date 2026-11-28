@@ -1,6 +1,6 @@
 
 export default {
-  basePath: "/e-commerce/dist/ricambi-pesanti/browser",
+  basePath: "/e-commerce",
   allowedHosts: [],
   supportedLocales: {
   "en-US": ""

@@ -5,33 +5,33 @@ export const CATALOG_CATEGORIES: CatalogCategory[] = [
     id: 'motore',
     name: 'Motore',
     description: 'Componenti, filtri e tutto per tenere il motore al massimo.',
-    image: '/images/category-engine.svg',
+    image: 'images/category-engine.svg',
     countLabel: '3 ricambi nel catalogo',
   },
   {
     id: 'freni',
     name: 'Freni',
     description: 'Sicurezza prima di tutto, su ogni strada e con ogni carico.',
-    image: '/images/category-brakes.svg',
+    image: 'images/category-brakes.svg',
     countLabel: '3 ricambi nel catalogo',
   },
   {
     id: 'trasmissione',
     name: 'Trasmissione',
     description: 'Frizioni, cambi e componenti per la trasmissione pesante.',
-    image: '/images/category-transmission.svg',
+    image: 'images/category-transmission.svg',
     countLabel: '3 ricambi nel catalogo',
   },
   {
     id: 'elettrico',
     name: 'Elettrico',
     description: 'Impianti, alternatori e componenti elettrici selezionati.',
-    image: '/images/category-electrical.svg',
+    image: 'images/category-electrical.svg',
     countLabel: '3 ricambi nel catalogo',
   },
 ];
 
-const galleryImages = ['/images/product-gallery-detail.svg', '/images/product-gallery-packaging.svg'];
+const galleryImages = ['images/product-gallery-detail.svg', 'images/product-gallery-packaging.svg'];
 
 export const CATALOG_ITEMS: CatalogItem[] = [
   {
@@ -47,8 +47,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Filtro olio ad alta efficienza per motori diesel di veicoli industriali. Contattaci con targa o VIN per verificare la compatibilità con il tuo mezzo.',
     price: 42.9,
     availability: 'Disponibile',
-    image: '/images/category-engine.svg',
-    images: ['/images/category-engine.svg', ...galleryImages],
+    image: 'images/category-engine.svg',
+    images: ['images/category-engine.svg', ...galleryImages],
   },
   {
     id: 'filtro-aria',
@@ -63,8 +63,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Filtro aria per motori diesel di veicoli industriali. Richiedi una verifica con i dati del veicolo prima di ordinare.',
     price: 68.4,
     availability: 'Disponibile',
-    image: '/images/category-engine.svg',
-    images: ['/images/category-engine.svg', ...galleryImages],
+    image: 'images/category-engine.svg',
+    images: ['images/category-engine.svg', ...galleryImages],
   },
   {
     id: 'pompa-acqua',
@@ -79,8 +79,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Pompa acqua per sistemi di raffreddamento di mezzi pesanti. Applicazione e disponibilità da confermare con il nostro team.',
     price: 184.9,
     availability: 'Su richiesta',
-    image: '/images/category-engine.svg',
-    images: ['/images/category-engine.svg', ...galleryImages],
+    image: 'images/category-engine.svg',
+    images: ['images/category-engine.svg', ...galleryImages],
   },
   {
     id: 'pastiglie-freno',
@@ -95,8 +95,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Kit pastiglie per asse anteriore, progettato per offrire frenata affidabile anche con carichi impegnativi. La compatibilità va verificata in base al veicolo.',
     price: 128.5,
     availability: 'Ultimi pezzi',
-    image: '/images/category-brakes.svg',
-    images: ['/images/category-brakes.svg', ...galleryImages],
+    image: 'images/category-brakes.svg',
+    images: ['images/category-brakes.svg', ...galleryImages],
   },
   {
     id: 'disco-freno',
@@ -111,8 +111,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Disco freno ventilato per applicazioni industriali. La verifica del modello del mezzo è consigliata prima dell’acquisto.',
     price: 246,
     availability: 'Disponibile',
-    image: '/images/category-brakes.svg',
-    images: ['/images/category-brakes.svg', ...galleryImages],
+    image: 'images/category-brakes.svg',
+    images: ['images/category-brakes.svg', ...galleryImages],
   },
   {
     id: 'valvola-freno',
@@ -127,8 +127,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Valvola per impianto frenante pneumatico. Contattaci con numero di telaio o codice OEM per verificare la versione corretta.',
     price: 96.5,
     availability: 'Ultimi pezzi',
-    image: '/images/category-brakes.svg',
-    images: ['/images/category-brakes.svg', ...galleryImages],
+    image: 'images/category-brakes.svg',
+    images: ['images/category-brakes.svg', ...galleryImages],
   },
   {
     id: 'kit-frizione',
@@ -143,8 +143,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Kit frizione rinforzato per applicazioni pesanti. Inviaci il numero OEM o i dati del mezzo per controllare applicazione e disponibilità.',
     price: 589,
     availability: 'Su richiesta',
-    image: '/images/category-transmission.svg',
-    images: ['/images/category-transmission.svg', ...galleryImages],
+    image: 'images/category-transmission.svg',
+    images: ['images/category-transmission.svg', ...galleryImages],
   },
   {
     id: 'cuscinetto-cambio',
@@ -159,8 +159,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Cuscinetto cambio per trasmissioni di veicoli pesanti. Codice applicativo da verificare in base al modello del mezzo.',
     price: 74.9,
     availability: 'Disponibile',
-    image: '/images/category-transmission.svg',
-    images: ['/images/category-transmission.svg', ...galleryImages],
+    image: 'images/category-transmission.svg',
+    images: ['images/category-transmission.svg', ...galleryImages],
   },
   {
     id: 'supporto-albero',
@@ -175,8 +175,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Supporto per albero di trasmissione destinato a mezzi pesanti. Compatibilità e disponibilità su verifica.',
     price: 112,
     availability: 'Su richiesta',
-    image: '/images/category-transmission.svg',
-    images: ['/images/category-transmission.svg', ...galleryImages],
+    image: 'images/category-transmission.svg',
+    images: ['images/category-transmission.svg', ...galleryImages],
   },
   {
     id: 'alternatore',
@@ -191,8 +191,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Alternatore 24V rigenerato e controllato per mezzi pesanti. Chiedici conferma della compatibilità e dello stato di disponibilità.',
     price: 215,
     availability: 'Disponibile',
-    image: '/images/category-electrical.svg',
-    images: ['/images/category-electrical.svg', ...galleryImages],
+    image: 'images/category-electrical.svg',
+    images: ['images/category-electrical.svg', ...galleryImages],
   },
   {
     id: 'motorino-avviamento',
@@ -207,8 +207,8 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Motorino avviamento 24V per veicoli industriali. Inviaci il VIN per verificare attacchi e compatibilità.',
     price: 328,
     availability: 'Disponibile',
-    image: '/images/category-electrical.svg',
-    images: ['/images/category-electrical.svg', ...galleryImages],
+    image: 'images/category-electrical.svg',
+    images: ['images/category-electrical.svg', ...galleryImages],
   },
   {
     id: 'sensore-abs',
@@ -223,7 +223,7 @@ export const CATALOG_ITEMS: CatalogItem[] = [
       'Sensore ruota per sistemi ABS di veicoli pesanti. Verifichiamo il codice corretto in base al mezzo.',
     price: 58,
     availability: 'Ultimi pezzi',
-    image: '/images/category-electrical.svg',
-    images: ['/images/category-electrical.svg', ...galleryImages],
+    image: 'images/category-electrical.svg',
+    images: ['images/category-electrical.svg', ...galleryImages],
   },
 ];
