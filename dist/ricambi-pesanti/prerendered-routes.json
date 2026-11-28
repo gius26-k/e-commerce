@@ -1,0 +1,9 @@
+{
+  "routes": {
+    "/": {},
+    "/categorie": {},
+    "/chi-siamo": {},
+    "/contatti": {},
+    "/marchi": {}
+  }
+}
