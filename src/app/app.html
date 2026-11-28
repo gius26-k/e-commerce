@@ -1,0 +1,79 @@
+<div class="flex min-h-screen flex-col">
+  <div class="flex min-h-[35px] items-center justify-center gap-2 bg-[#17191c] px-5 py-1.5 text-center text-[11px] tracking-wide text-stone-100 max-sm:text-[9px]">
+    <span>Spedizione gratuita da 150€</span>
+    <span aria-hidden="true">·</span>
+    <strong class="text-[#ff7468]">Supporto ricambi specializzato</strong>
+  </div>
+
+  <header class="relative z-20 border-b border-[#ecebea] bg-white">
+    <div class="mx-auto grid min-h-[88px] w-[min(1240px,calc(100%-64px))] grid-cols-[220px_minmax(240px,1fr)_auto] items-center gap-10 max-[860px]:min-h-[74px] max-[860px]:w-[calc(100%_-_40px)] max-[860px]:max-w-[650px] max-[860px]:grid-cols-[1fr_auto] max-[860px]:gap-4">
+      <a class="flex w-fit items-center gap-2.5 text-ink no-underline" routerLink="/" aria-label="Ricambi Pesanti, homepage">
+        <span class="grid size-[43px] place-items-center rounded-xl bg-brand-red text-white max-sm:size-[38px]">
+          <svg class="size-[27px]" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M4 20.5h15.2V8.2H4v12.3Zm15.2-8.8h5.3l4 4.7v4.1h-9.3v-8.8Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <circle cx="9.3" cy="22.2" r="2.4" fill="currentColor"/><circle cx="24" cy="22.2" r="2.4" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="grid gap-1 leading-none">
+          <strong class="text-[17px] font-extrabold tracking-[-.065em] max-sm:text-[15px]">RICAMBI<span class="text-brand-red">PESANTI</span></strong>
+          <small class="mt-1 text-[8px] font-bold tracking-[.17em] text-stone-500">IL TUO PARTNER SU STRADA</small>
+        </span>
+      </a>
+
+      <a class="flex h-[46px] items-center rounded-lg border border-[#e8e5e2] bg-[#faf9f8] text-stone-500 no-underline transition-colors duration-200 hover:border-brand-red/40 hover:text-brand-red max-[860px]:hidden" routerLink="/" fragment="catalog-search" aria-label="Vai alla ricerca ricambi">
+        <svg class="mx-3.5 size-[17px]" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span class="flex-1 text-xs">Cerca per codice OEM, targa o nome ricambio</span><kbd class="mr-3 text-[10px] text-stone-400">⌘ K</kbd>
+      </a>
+
+      <div class="flex items-center gap-5 max-[860px]:gap-3">
+        <a class="grid gap-1 text-[11px] font-bold text-ink no-underline max-[860px]:hidden" routerLink="/contatti">Hai bisogno di aiuto?<small class="text-[10px] font-medium text-stone-400">Parla con un esperto</small></a>
+        <a class="inline-flex items-center gap-2 rounded-lg border border-stone-200 px-3 py-2.5 text-[11px] font-bold text-ink no-underline transition-all duration-200 hover:border-brand-red hover:text-brand-red max-sm:p-2.5" routerLink="/preventivo" aria-label="Vai al preventivo">
+          <svg class="size-[17px]" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.3" fill="currentColor"/><circle cx="18" cy="20" r="1.3" fill="currentColor"/></svg>
+          <span class="max-sm:hidden">Preventivo</span>
+        </a>
+        <button class="hidden size-[38px] place-items-center border-0 bg-transparent text-2xl text-ink max-[860px]:grid" type="button" (click)="menuOpen = !menuOpen" [attr.aria-expanded]="menuOpen" aria-label="Apri menu">
+          {{ menuOpen ? '×' : '☰' }}
+        </button>
+      </div>
+    </div>
+
+    <nav class="mx-auto flex min-h-12 w-[min(1240px,calc(100%-64px))] items-center justify-between border-t border-[#f1efed] max-[860px]:hidden max-[860px]:w-[calc(100%_-_40px)] max-[860px]:max-w-[650px]" [style.display]="menuOpen ? 'grid' : null" [class.!gap-4]="menuOpen" [class.!items-stretch]="menuOpen" [class.!py-4]="menuOpen" aria-label="Navigazione principale">
+      <div class="flex items-center gap-[27px] max-[860px]:flex-col max-[860px]:items-stretch max-[860px]:gap-4">
+        <a class="text-[11px] font-semibold text-stone-600 no-underline transition-colors hover:text-brand-red" routerLink="/" routerLinkActive="!text-brand-red" [routerLinkActiveOptions]="{ exact: true }" (click)="menuOpen = false">Home</a>
+        <a class="text-[11px] font-semibold text-stone-600 no-underline transition-colors hover:text-brand-red" routerLink="/categorie" routerLinkActive="!text-brand-red" (click)="menuOpen = false">Categorie ricambi</a>
+        <a class="text-[11px] font-semibold text-stone-600 no-underline transition-colors hover:text-brand-red" routerLink="/marchi" routerLinkActive="!text-brand-red" (click)="menuOpen = false">Marchi</a>
+        <a class="text-[11px] font-semibold text-stone-600 no-underline transition-colors hover:text-brand-red" routerLink="/chi-siamo" routerLinkActive="!text-brand-red" (click)="menuOpen = false">Chi siamo</a>
+        <a class="text-[11px] font-semibold text-stone-600 no-underline transition-colors hover:text-brand-red" routerLink="/contatti" routerLinkActive="!text-brand-red" (click)="menuOpen = false">Contatti</a>
+      </div>
+      <a class="text-[11px] font-semibold text-brand-red no-underline max-[860px]:text-left" routerLink="/preventivo" (click)="menuOpen = false">Non trovi il ricambio? Chiedi a noi →</a>
+    </nav>
+  </header>
+
+  <main class="min-h-[60vh] flex-1">
+    <router-outlet />
+  </main>
+
+  <footer class="mt-[78px] bg-[#191b1e] text-stone-100">
+    <div class="mx-auto grid w-[min(1240px,calc(100%-64px))] grid-cols-[1.7fr_1fr_1fr_1fr] gap-12 py-14 max-[860px]:w-[calc(100%_-_40px)] max-[860px]:max-w-[650px] max-[860px]:grid-cols-2 max-[860px]:gap-x-6 max-[860px]:gap-y-9">
+      <div class="max-sm:col-span-2">
+        <a class="flex w-fit items-center gap-2.5 text-white no-underline" routerLink="/" aria-label="Ricambi Pesanti, homepage">
+          <span class="grid size-[43px] place-items-center rounded-xl bg-brand-red text-white"><svg class="size-[27px]" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 20.5h15.2V8.2H4v12.3Zm15.2-8.8h5.3l4 4.7v4.1h-9.3v-8.8Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="9.3" cy="22.2" r="2.4" fill="currentColor"/><circle cx="24" cy="22.2" r="2.4" fill="currentColor"/></svg></span>
+          <span class="grid gap-1 leading-none"><strong class="text-[17px] font-extrabold tracking-[-.065em]">RICAMBI<span class="text-[#ff7468]">PESANTI</span></strong><small class="mt-1 text-[8px] font-bold tracking-[.17em] text-stone-400">IL TUO PARTNER SU STRADA</small></span>
+        </a>
+        <p class="mt-5 max-w-[290px] text-xs leading-[1.8] text-stone-400">Ricambi affidabili per camion e mezzi pesanti. Ti aiutiamo a trovare il pezzo giusto, senza fermare il tuo lavoro.</p>
+      </div>
+      <div class="grid content-start gap-3 text-[11px] text-stone-400">
+        <strong class="mb-1.5 text-white">ESPLORA</strong><a class="text-inherit no-underline hover:text-white" routerLink="/categorie">Categorie</a><a class="text-inherit no-underline hover:text-white" routerLink="/marchi">Marchi</a><a class="text-inherit no-underline hover:text-white" routerLink="/chi-siamo">Chi siamo</a>
+      </div>
+      <div class="grid content-start gap-3 text-[11px] text-stone-400">
+        <strong class="mb-1.5 text-white">SUPPORTO</strong><a class="text-inherit no-underline hover:text-white" routerLink="/preventivo">Richiedi un preventivo</a><a class="text-inherit no-underline hover:text-white" routerLink="/contatti">Contatti</a><span>Lun–Ven, 8:30–18:00</span>
+      </div>
+      <div class="grid content-start gap-3 text-[11px] text-stone-400">
+        <strong class="mb-1.5 text-white">IL NOSTRO IMPEGNO</strong><span>Ricambi selezionati</span><span>Verifica compatibilità</span><span>Assistenza specializzata</span>
+      </div>
+    </div>
+    <div class="mx-auto flex w-[min(1240px,calc(100%-64px))] justify-between gap-3 border-t border-[#343638] py-[18px] text-[10px] text-stone-500 max-[860px]:w-[calc(100%_-_40px)] max-[860px]:max-w-[650px] max-sm:w-[calc(100%_-_32px)] max-sm:text-[9px]">
+      <span>© 2026 Ricambi Pesanti. Tutti i diritti riservati.</span><span>La strada non si ferma.</span>
+    </div>
+  </footer>
+</div>

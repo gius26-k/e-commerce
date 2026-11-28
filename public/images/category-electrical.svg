@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" fill="none">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="900" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#363b3d"/><stop offset="1" stop-color="#1d2225"/></linearGradient><linearGradient id="battery" x1="301" y1="143" x2="596" y2="367" gradientUnits="userSpaceOnUse"><stop stop-color="#deded8"/><stop offset="1" stop-color="#979d9b"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M0 0h900v500H0z"/>
+  <circle cx="451" cy="248" r="192" stroke="#fff" stroke-opacity=".07" stroke-width="2"/>
+  <path d="M314 179h276v207H314z" fill="url(#battery)" stroke="#f4f2ec" stroke-width="5"/>
+  <path d="M355 148h57v31h-57zm137 0h57v31h-57z" fill="#7c8280"/>
+  <path d="M371 210h91v121h-91z" fill="#303638"/>
+  <path d="m489 209-45 67h38l-27 56 75-83h-42l26-40h-25Z" fill="#c92f25"/>
+  <path d="M330 365h242" stroke="#757b79" stroke-width="7"/>
+  <circle cx="352" cy="388" r="16" fill="#252a2c"/>
+  <circle cx="566" cy="388" r="16" fill="#252a2c"/>
+  <path d="M92 420h716" stroke="#fff" stroke-opacity=".13" stroke-width="2"/>
+</svg>

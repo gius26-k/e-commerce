@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="900" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f5f1eb"/>
+      <stop offset="1" stop-color="#ded8cf"/>
+    </linearGradient>
+    <linearGradient id="box" x1="293" y1="195" x2="608" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d34a3f"/>
+      <stop offset="1" stop-color="#9d241e"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h900v640H0z"/>
+  <circle cx="450" cy="312" r="218" stroke="#fff" stroke-opacity=".62" stroke-width="2"/>
+  <path d="m265 246 183-94 185 94-184 98-184-98Z" fill="#efebe4" stroke="#a9a39a" stroke-width="6"/>
+  <path d="M265 246v183l184 100V344L265 246Z" fill="#bcb5aa"/>
+  <path d="M449 344v185l184-99V246L449 344Z" fill="url(#box)"/>
+  <path d="m355 198 184 97" stroke="#c92f25" stroke-width="18"/>
+  <path d="M483 375h106v92H483z" fill="#fff" fill-opacity=".9"/>
+  <path d="M502 393h67m-67 15h67m-67 15h44" stroke="#c92f25" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="362" cy="348" r="59" fill="#f3f0e9" stroke="#868c89" stroke-width="10"/>
+  <circle cx="362" cy="348" r="34" fill="#424847"/>
+  <circle cx="362" cy="348" r="14" fill="#c92f25"/>
+  <path d="M92 552h716" stroke="#c9c4bb" stroke-width="2"/>
+  <rect x="337" y="506" width="226" height="37" rx="18.5" fill="#fff" fill-opacity=".85"/>
+  <text x="450" y="530" fill="#67625c" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="middle">CONFEZIONE INDICATIVA</text>
+</svg>

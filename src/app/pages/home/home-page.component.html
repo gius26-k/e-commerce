@@ -1,0 +1,88 @@
+<section class="relative flex min-h-[475px] items-center overflow-hidden bg-[#262322] text-white max-sm:min-h-[480px] max-sm:items-start">
+  <div class="absolute inset-0 scale-[1.015] bg-[url('/images/hero-truck.svg')] bg-cover bg-[center_54%] max-sm:bg-[64%_center]"></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/75 to-black/20 max-sm:bg-gradient-to-r max-sm:from-black/90 max-sm:via-black/75 max-sm:to-black/50"></div>
+  <div class="relative z-10 mx-auto w-[min(1240px,calc(100%-64px))] py-12 max-[860px]:w-[calc(100%-48px)] max-sm:w-[calc(100%-36px)] max-sm:pt-[58px]">
+    <div class="flex items-center gap-2 text-[9px] font-extrabold tracking-[.16em] text-[#ffc2ba]"><span class="size-1.5 rounded-full bg-brand-coral ring-4 ring-brand-coral/20"></span> SPECIALISTI DEL RICAMBIO PESANTE</div>
+    <h1 class="mt-6 mb-3.5 font-display text-[clamp(42px,5vw,66px)] font-extrabold leading-[1.02] tracking-[-.075em] max-sm:text-[45px]">Il tuo lavoro<br />non si <em class="text-brand-coral not-italic">ferma mai.</em></h1>
+    <p class="mb-6 max-w-[400px] text-xs leading-[1.8] text-stone-200 max-sm:max-w-[340px] max-sm:text-[11px]">Trova il ricambio giusto per il tuo mezzo. Noi ti aiutiamo a rimetterti in strada, senza perdere tempo.</p>
+    <div class="flex flex-wrap gap-2.5">
+      <a class="inline-flex min-h-[42px] items-center justify-center gap-5 rounded-md bg-brand-red px-[17px] text-[10px] font-bold text-white no-underline transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-red-dark motion-reduce:transition-none" routerLink="/preventivo">Trova il tuo ricambio <span aria-hidden="true">→</span></a>
+      <a class="inline-flex min-h-[42px] items-center justify-center rounded-md border border-white/35 bg-white/5 px-[17px] text-[10px] font-bold text-white no-underline transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/15 motion-reduce:transition-none" routerLink="/categorie">Esplora le categorie</a>
+    </div>
+    <div class="mt-[30px] flex items-center gap-3">
+      <div class="flex pl-1" aria-hidden="true"><span class="-ml-1 grid size-6 place-items-center rounded-full border-2 border-[#282524] bg-[#ded3c7] text-[8px] text-[#46382c]">G</span><span class="-ml-1 grid size-6 place-items-center rounded-full border-2 border-[#282524] bg-[#c8d3c9] text-[8px] text-[#46382c]">M</span><span class="-ml-1 grid size-6 place-items-center rounded-full border-2 border-[#282524] bg-[#d6c6bd] text-[8px] text-[#46382c]">L</span><b class="-ml-1 grid size-6 place-items-center rounded-full border-2 border-[#282524] bg-brand-red text-[9px]">+</b></div>
+      <div class="grid gap-1"><strong class="text-[9px] font-semibold">La fiducia di chi è sempre in strada</strong><small class="text-[8px] text-stone-300">Supporto vero, ricambi verificati</small></div>
+    </div>
+  </div>
+  <div class="absolute right-[max(32px,calc((100%-1240px)/2))] bottom-[37px] flex items-center gap-2 rounded-lg border border-white/20 bg-black/50 px-3.5 py-3 backdrop-blur-md max-[860px]:right-6 max-[860px]:bottom-[22px] max-sm:right-[18px] max-sm:bottom-4">
+    <strong class="font-display text-[22px] tracking-[-.06em] text-[#ff8175]">100%</strong><span class="text-[7px] font-bold leading-relaxed tracking-[.1em] text-stone-200">IMPEGNATI<br />PER IL TUO MEZZO</span>
+  </div>
+</section>
+
+<section class="relative z-10 mx-auto -mt-[22px] flex min-h-[90px] w-[min(1030px,calc(100%-64px))] items-center justify-between gap-6 rounded-[10px] border border-stone-200 bg-white p-4 pl-[22px] shadow-[0_9px_35px_rgb(45_37_31_/_9%)] max-[860px]:-mt-[18px] max-[860px]:w-[calc(100%-48px)] max-[860px]:flex-col max-[860px]:items-stretch max-[860px]:gap-3.5 max-[860px]:p-[15px] max-sm:w-[calc(100%-32px)]">
+  <div class="flex items-center gap-3">
+    <span class="grid size-[38px] place-items-center rounded-lg bg-[#faeeec] text-[27px] text-brand-red" aria-hidden="true">⌕</span>
+    <div><h2 id="quick-search-heading" class="mb-1 text-xs font-bold tracking-tight">Cerchi un ricambio preciso?</h2><p class="m-0 text-[9px] text-stone-500">Cerca per codice OEM, nome o marchio.</p></div>
+  </div>
+  <form id="catalog-search" class="flex h-11 w-[min(495px,55%)] rounded-lg border border-stone-200 bg-[#faf9f8] p-1 max-[860px]:w-full" aria-labelledby="quick-search-heading" (submit)="$event.preventDefault(); searchCatalog(searchInput.value)">
+    <input #searchInput class="min-w-0 flex-1 border-0 bg-transparent px-2.5 text-[10px] outline-none placeholder:text-stone-400 focus-visible:outline-none" type="search" placeholder="Es. codice OEM, filtro olio, Bosch..." aria-label="Cerca nel catalogo" />
+    <button class="shrink-0 rounded-md bg-brand-red px-3 text-[9px] font-bold text-white transition-colors duration-200 hover:bg-brand-red-dark disabled:cursor-wait disabled:opacity-70 max-sm:px-2" type="submit" [disabled]="searchLoading()">{{ searchLoading() ? 'Cerco…' : 'Cerca ricambi' }} <span aria-hidden="true" class="pl-2">→</span></button>
+  </form>
+</section>
+
+@if (searchError()) {
+  <p class="mx-auto my-5 w-[min(1030px,calc(100%-64px))] text-[11px] text-red-800">{{ searchError() }}</p>
+} @else if (searchResults(); as results) {
+  <section class="mx-auto mt-[30px] w-[min(1030px,calc(100%-64px))] max-[860px]:w-[calc(100%-48px)] max-sm:w-[calc(100%-32px)]">
+    <div class="mb-3.5 flex items-end justify-between"><div><span class="text-[9px] font-extrabold tracking-[.16em] text-brand-red">CATALOGO</span><h2 class="mt-2 text-[22px] font-bold tracking-tight">Risultati della ricerca</h2></div><button class="text-[10px] font-bold text-brand-red" type="button" (click)="searchResults.set(null)">Chiudi ×</button></div>
+    @if (results.length) {
+      <div class="grid grid-cols-4 gap-3 max-[860px]:grid-cols-2 max-sm:grid-cols-1">
+        @for (item of results; track item.id) {
+          <a class="rounded-lg border border-line p-4 text-ink no-underline transition-all duration-300 hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none" [routerLink]="['/ricambi', item.slug]"><span class="text-[9px] font-bold text-brand-red">{{ item.category }} · {{ item.availability }}</span><h3 class="my-2 min-h-[34px] text-[11px] leading-relaxed">{{ item.name }}</h3><p class="mb-2 text-[9px] text-muted">{{ item.brand }} · {{ item.condition }}</p><div class="flex items-center justify-between"><code class="text-[9px] text-muted">{{ item.oemCode }}</code><strong class="text-xs">{{ item.price | currency:'EUR':'symbol':'1.2-2':'it-IT' }}</strong></div></a>
+        }
+      </div>
+    } @else {
+      <p class="my-5 text-[11px] text-muted">Nessun risultato. <a class="font-bold text-brand-red" routerLink="/preventivo">Chiedi aiuto a un esperto</a>: lo troviamo noi.</p>
+    }
+  </section>
+}
+
+<section class="mx-auto mt-[31px] grid w-[min(1030px,calc(100%-64px))] grid-cols-3 gap-[22px] border-b border-stone-100 px-2.5 pb-6 max-[860px]:w-[calc(100%-48px)] max-sm:w-[calc(100%-32px)] max-sm:grid-cols-1 max-sm:gap-4">
+  <div class="flex items-center gap-3"><span class="grid size-[34px] shrink-0 place-items-center rounded-full border border-[#f1d8d4] text-[13px] font-bold text-brand-red">✓</span><div class="grid gap-1"><strong class="text-[10px]">Compatibilità verificata</strong><small class="text-[9px] text-muted">Il pezzo giusto per il tuo mezzo</small></div></div>
+  <div class="flex items-center gap-3"><span class="grid size-[34px] shrink-0 place-items-center rounded-full border border-[#f1d8d4] text-[13px] font-bold text-brand-red">↗</span><div class="grid gap-1"><strong class="text-[10px]">Consegna rapida</strong><small class="text-[9px] text-muted">Il tuo lavoro non può aspettare</small></div></div>
+  <div class="flex items-center gap-3"><span class="grid size-[34px] shrink-0 place-items-center rounded-full border border-[#f1d8d4] text-[13px] font-bold text-brand-red">☏</span><div class="grid gap-1"><strong class="text-[10px]">Esperti al tuo fianco</strong><small class="text-[9px] text-muted">Persone vere, risposte chiare</small></div></div>
+</section>
+
+<section class="mx-auto mt-[67px] w-[min(1030px,calc(100%-64px))] max-[860px]:w-[calc(100%-48px)] max-sm:mt-12 max-sm:w-[calc(100%-32px)]">
+  <div class="mb-6 flex items-end justify-between gap-5 max-sm:mb-[18px] max-sm:flex-col max-sm:items-start">
+    <div><span class="text-[9px] font-extrabold tracking-[.16em] text-brand-red">IL NOSTRO CATALOGO</span><h2 class="mt-2.5 font-display text-[30px] font-bold leading-[1.15] tracking-[-.065em] max-sm:text-[28px]">Ricambi per ogni<br /><em class="text-brand-red not-italic">chilometro</em> di strada.</h2></div>
+    <a class="text-[10px] font-bold text-brand-red no-underline transition-transform duration-200 hover:translate-x-1" routerLink="/categorie">Tutte le categorie <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="grid grid-cols-4 gap-3.5 max-[860px]:grid-cols-2 max-sm:gap-2">
+    @for (category of categories(); track category.id) { <app-category-card [category]="category" /> }
+  </div>
+</section>
+
+<section class="relative mx-auto mt-[76px] flex min-h-[295px] w-[min(1030px,calc(100%-64px))] items-center justify-between gap-10 overflow-hidden rounded-xl bg-surface px-12 py-[35px] max-[860px]:w-[calc(100%-48px)] max-[860px]:p-[30px] max-sm:mt-[54px] max-sm:w-[calc(100%-32px)] max-sm:flex-col max-sm:items-stretch max-sm:gap-0 max-sm:px-[22px] max-sm:pb-2.5 max-sm:pt-[25px]">
+  <div class="pointer-events-none absolute -top-[90px] -right-[54px] size-[360px] rounded-full border border-[#e6e1dc]"></div>
+  <div class="relative z-10 order-2 w-[43%] opacity-90 max-[860px]:w-[38%] max-sm:order-1 max-sm:max-h-[125px] max-sm:w-full max-sm:overflow-hidden" aria-hidden="true">
+    <svg class="h-auto w-full" viewBox="0 0 360 180" fill="none"><path d="M22 110h224V41H66v69m180-45h56l38 43v26H246V65Z" fill="#c92f25"/><path d="M265 75h28l27 32h-55V75Z" fill="#f3b2a9"/><path d="M43 116h271" stroke="#fff" stroke-width="4"/><circle cx="81" cy="127" r="20" fill="#202124" stroke="#fff" stroke-width="5"/><circle cx="275" cy="127" r="20" fill="#202124" stroke="#fff" stroke-width="5"/><path d="M92 52h113v49H92z" fill="#f8eae7"/><path d="M112 70h74" stroke="#c92f25" stroke-width="4" stroke-linecap="round"/></svg>
+  </div>
+  <div class="relative z-10 max-w-[460px] max-sm:pb-5">
+    <span class="text-[9px] font-extrabold tracking-[.16em] text-brand-red">UN RICAMBIO, zero DUBBI</span>
+    <h2 class="my-3 font-display text-[30px] font-bold leading-tight tracking-[-.065em] max-sm:text-[27px]">La compatibilità?<br /><em class="text-brand-red not-italic">La verifichiamo noi.</em></h2>
+    <p class="mb-4 max-w-[400px] text-[10px] leading-[1.8] text-muted">Con targa o numero di telaio troviamo il ricambio adatto al tuo veicolo. Meno resi, più strada.</p>
+    @if (vehicleContext.vehicle(); as vehicle) { <p class="text-[10px] text-muted">Veicolo salvato: <strong class="text-ink">{{ vehicle.plate || vehicle.vin }}</strong></p> }
+    <a class="mt-1 inline-flex min-h-[42px] items-center justify-center gap-5 rounded-md bg-ink px-[17px] text-[10px] font-bold text-white no-underline transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#36383b] motion-reduce:transition-none" routerLink="/preventivo">Chiedi un preventivo <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section class="mx-auto mt-[68px] w-[min(1030px,calc(100%-64px))] border-b border-stone-100 pb-[58px] text-center max-[860px]:w-[calc(100%-48px)] max-sm:mt-[52px] max-sm:w-[calc(100%-32px)] max-sm:pb-10">
+  <span class="text-[9px] font-extrabold tracking-[.16em] text-brand-red">I MARCHI DI CUI CI FIDIAMO</span><h2 class="my-[9px] mb-[29px] font-display text-[22px] font-bold tracking-tight">Qualità che va lontano.</h2>
+  <div class="flex items-center justify-between gap-[22px] text-stone-400 max-sm:flex-wrap max-sm:justify-center max-sm:gap-x-7 max-sm:gap-y-5" aria-label="Marchi trattati"><span class="text-base font-extrabold tracking-tight max-sm:text-sm">IVECO</span><span class="text-base font-extrabold tracking-tight max-sm:text-sm">SCANIA</span><span class="text-base font-extrabold tracking-tight max-sm:text-sm">VOLVO</span><span class="text-base font-extrabold tracking-tight max-sm:text-sm">DAF</span><span class="text-base font-extrabold tracking-tight max-sm:text-sm">MAN</span><span class="text-xs font-bold">Mercedes-Benz</span></div>
+</section>
+
+<section class="mx-auto mt-[51px] flex w-[min(1030px,calc(100%-64px))] items-center justify-between gap-5 max-[860px]:w-[calc(100%-48px)] max-sm:mt-[39px] max-sm:w-[calc(100%-32px)] max-sm:flex-col max-sm:items-start">
+  <div><span class="text-[9px] font-extrabold tracking-[.16em] text-brand-red">IL TUO MEZZO NON PUÒ ASPETTARE</span><h2 class="mt-[9px] font-display text-[27px] font-bold leading-tight tracking-[-.065em] max-sm:text-[26px]">Hai già il ricambio<br />in mente?</h2></div>
+  <a class="inline-flex min-h-[42px] items-center justify-center gap-5 rounded-md bg-brand-red px-[17px] text-[10px] font-bold text-white no-underline transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-red-dark motion-reduce:transition-none" routerLink="/preventivo">Parliamone subito <span aria-hidden="true">→</span></a>
+</section>

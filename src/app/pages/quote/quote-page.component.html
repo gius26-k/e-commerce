@@ -1,0 +1,77 @@
+<section class="mx-auto mt-[55px] grid w-[min(1050px,calc(100%-64px))] grid-cols-[.8fr_1.2fr] items-start gap-[78px] max-[800px]:mt-[30px] max-[800px]:w-[min(620px,calc(100%-40px))] max-[800px]:grid-cols-1 max-[800px]:gap-6 max-sm:mt-5 max-sm:w-[calc(100%-30px)]">
+  <div class="sticky top-7 pt-1.5 max-[800px]:static">
+    <a class="mb-12 inline-block text-xs text-muted no-underline transition-colors hover:text-brand-red max-[800px]:mb-[26px]" routerLink="/">← Torna alla home</a>
+    <span class="block text-[11px] font-extrabold tracking-[.16em] text-brand-red">TI AIUTIAMO NOI</span>
+    <h1 class="my-3.5 font-display text-[clamp(36px,4vw,48px)] font-bold leading-[1.08] tracking-[-.075em] max-[800px]:text-[39px]">Troviamo il ricambio<br /><em class="text-brand-red not-italic">giusto per te.</em></h1>
+    <p class="max-w-[360px] text-sm leading-[1.8] text-muted">Dicci qualcosa sul tuo mezzo e sul pezzo che ti serve. Un nostro esperto verificherà la compatibilità e ti ricontatterà.</p>
+    <div class="mt-[23px] flex items-center gap-2 text-xs font-semibold text-[#615d58]"><span class="grid size-[23px] place-items-center rounded-full bg-[#f7e9e7] font-extrabold text-brand-red">✓</span> Risposta da persone vere, senza impegno</div>
+  </div>
+
+  <form class="rounded-xl border border-stone-200 bg-white p-[27px_30px_28px] shadow-[0_10px_35px_rgb(34_28_23_/_4%)] max-sm:p-[21px_17px]" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+    <div class="mb-[18px] flex items-center gap-3">
+      <span class="grid size-[30px] shrink-0 place-items-center rounded-lg bg-[#faeeec] text-[11px] font-extrabold text-brand-red">01</span>
+      <div><h2 class="mb-1 text-sm font-bold tracking-tight">Il tuo veicolo</h2><p class="m-0 text-xs text-stone-500">Ci serve per verificare la compatibilità del ricambio.</p></div>
+    </div>
+    <div class="mb-[15px] flex gap-2 rounded-md bg-[#faf8f6] px-3 py-2.5 text-xs leading-relaxed text-muted"><span class="text-brand-red" aria-hidden="true">ⓘ</span> Inserisci almeno uno tra targa e numero di telaio (VIN).</div>
+    <div class="grid grid-cols-2 gap-3.5 max-sm:grid-cols-1 max-sm:gap-0">
+      <label class="mb-[15px] grid min-w-0 content-start gap-[7px] text-xs font-bold text-[#3a3835]">
+        <span>Targa italiana</span>
+        <input class="w-full min-w-0 rounded-md border border-stone-200 bg-white px-3 py-[11px] text-sm font-normal text-ink outline-none transition focus:border-[#cf756d] focus:ring-4 focus:ring-brand-red/10" type="text" formControlName="plate" placeholder="Es. AB123CD" maxlength="7" autocomplete="off" (input)="formatPlate($event)" />
+        @if (form.controls.plate.touched && form.controls.plate.invalid) { <small class="text-xs font-medium leading-relaxed text-red-800">Formato targa non valido (es. AB123CD).</small> }
+      </label>
+      <label class="mb-[15px] grid min-w-0 content-start gap-[7px] text-xs font-bold text-[#3a3835]">
+        <span>Numero di telaio (VIN)</span>
+        <input class="w-full min-w-0 rounded-md border border-stone-200 bg-white px-3 py-[11px] text-sm font-normal text-ink outline-none transition focus:border-[#cf756d] focus:ring-4 focus:ring-brand-red/10" type="text" formControlName="vin" placeholder="17 caratteri alfanumerici" maxlength="17" autocomplete="off" (input)="formatVin($event)" />
+        @if (form.controls.vin.touched && form.controls.vin.invalid) { <small class="text-xs font-medium leading-relaxed text-red-800">Il VIN deve contenere 17 caratteri, senza I, O o Q.</small> }
+      </label>
+    </div>
+    @if (form.touched && form.hasError('vehicleIdentifierRequired')) { <small class="-mt-1.5 block text-xs font-medium leading-relaxed text-red-800">Inserisci una targa o un numero di telaio per continuare.</small> }
+
+    <div class="my-[21px] h-px bg-stone-100"></div>
+    <div class="mb-[18px] flex items-center gap-3">
+      <span class="grid size-[30px] shrink-0 place-items-center rounded-lg bg-[#faeeec] text-[11px] font-extrabold text-brand-red">02</span>
+      <div><h2 class="mb-1 text-sm font-bold tracking-tight">Il ricambio che cerchi</h2><p class="m-0 text-xs text-stone-500">Più dettagli ci dai, più precisa sarà la nostra risposta.</p></div>
+    </div>
+    <label class="mb-[15px] grid min-w-0 content-start gap-[7px] text-xs font-bold text-[#3a3835]">
+      <span>Descrizione ricambio <b class="text-brand-red">*</b></span>
+      <textarea class="w-full min-w-0 resize-y rounded-md border border-stone-200 bg-white px-3 py-[11px] text-sm font-normal text-ink outline-none transition placeholder:text-stone-400 focus:border-[#cf756d] focus:ring-4 focus:ring-brand-red/10" formControlName="partDescription" rows="3" placeholder="Nome del pezzo, codice OEM, lato o posizione..."></textarea>
+      @if (form.controls.partDescription.touched && form.controls.partDescription.hasError('required')) { <small class="text-xs font-medium leading-relaxed text-red-800">Descrivi il ricambio che ti serve.</small> }
+    </label>
+    <label class="mb-[15px] grid min-w-0 content-start gap-[7px] text-xs font-bold text-[#3a3835]">
+      <span>Condizione preferita</span>
+      <select class="w-full min-w-0 rounded-md border border-stone-200 bg-white px-3 py-[11px] text-sm font-normal text-ink outline-none transition focus:border-[#cf756d] focus:ring-4 focus:ring-brand-red/10" formControlName="condition"><option>Indifferente</option><option>Nuovo Originale</option><option>Aftermarket</option><option>Usato / Rigenerato</option></select>
+    </label>
+    <label class="mb-[15px] grid min-w-0 content-start gap-[7px] text-xs font-bold text-[#3a3835]">
+      <span>Foto o documenti <small class="text-[11px] font-medium text-stone-500">(facoltativo)</small></span>
+      <input class="w-full min-w-0 cursor-pointer rounded-md border border-stone-200 bg-[#faf9f8] p-2 text-xs font-normal file:mr-2.5 file:cursor-pointer file:rounded file:border file:border-stone-200 file:bg-white file:px-2.5 file:py-1.5 file:text-[11px] file:text-stone-700" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" (change)="selectAttachment($event)" />
+      <span class="text-[11px] font-normal text-stone-500">Carica una foto del pezzo o del libretto · JPG, PNG, WEBP, PDF · max 5 MB</span>
+      @if (selectedFileName) { <span class="text-[11px] text-green-800">✓ {{ selectedFileName }}</span> }
+      @if (fileError) { <small class="text-xs font-medium leading-relaxed text-red-800">{{ fileError }}</small> }
+    </label>
+
+    <div class="my-[21px] h-px bg-stone-100"></div>
+    <div class="mb-[18px] flex items-center gap-3">
+      <span class="grid size-[30px] shrink-0 place-items-center rounded-lg bg-[#faeeec] text-[11px] font-extrabold text-brand-red">03</span>
+      <div><h2 class="mb-1 text-sm font-bold tracking-tight">Come ti ricontattiamo?</h2><p class="m-0 text-xs text-stone-500">Per un riscontro veloce, meglio telefono o WhatsApp.</p></div>
+    </div>
+    <div class="grid grid-cols-2 gap-3.5 max-sm:grid-cols-1 max-sm:gap-0">
+      <label class="mb-[15px] grid min-w-0 content-start gap-[7px] text-xs font-bold text-[#3a3835]">
+        <span>Nome e cognome <b class="text-brand-red">*</b></span>
+        <input class="w-full min-w-0 rounded-md border border-stone-200 bg-white px-3 py-[11px] text-sm font-normal text-ink outline-none transition focus:border-[#cf756d] focus:ring-4 focus:ring-brand-red/10" type="text" formControlName="name" placeholder="Come ti chiami?" autocomplete="name" />
+        @if (form.controls.name.touched && form.controls.name.hasError('required')) { <small class="text-xs font-medium leading-relaxed text-red-800">Inserisci il tuo nome.</small> }
+      </label>
+      <label class="mb-[15px] grid min-w-0 content-start gap-[7px] text-xs font-bold text-[#3a3835]">
+        <span>Telefono / WhatsApp <b class="text-brand-red">*</b></span>
+        <input class="w-full min-w-0 rounded-md border border-stone-200 bg-white px-3 py-[11px] text-sm font-normal text-ink outline-none transition focus:border-[#cf756d] focus:ring-4 focus:ring-brand-red/10" type="tel" formControlName="phone" placeholder="+39 333 123 4567" autocomplete="tel" />
+        @if (form.controls.phone.touched && form.controls.phone.invalid) { <small class="text-xs font-medium leading-relaxed text-red-800">Inserisci un numero di telefono valido.</small> }
+      </label>
+    </div>
+    <label class="my-2 flex cursor-pointer items-start gap-2 text-[11px] leading-relaxed text-[#67625e]"><input class="m-0 size-3.5 shrink-0 accent-brand-red" type="checkbox" formControlName="consent" /><span>Acconsento a essere ricontattato per questa richiesta. <b class="text-brand-red">*</b></span></label>
+    @if (form.controls.consent.touched && form.controls.consent.invalid) { <small class="mb-2 ml-[22px] block text-xs font-medium leading-relaxed text-red-800">È necessario dare il consenso per inviare la richiesta.</small> }
+
+    @if (successMessage) { <div class="mt-3.5 rounded-md bg-green-50 px-3 py-2.5 text-xs leading-relaxed text-green-800" role="status">{{ successMessage }}</div> }
+    @if (submitError) { <div class="mt-3.5 rounded-md bg-red-50 px-3 py-2.5 text-xs leading-relaxed text-red-800" role="alert">{{ submitError }}</div> }
+    <button class="mt-[15px] flex min-h-11 w-full items-center justify-center gap-3 rounded-md border-0 bg-brand-red text-xs font-bold text-white transition-all duration-300 hover:bg-brand-red-dark disabled:cursor-wait disabled:opacity-70 motion-reduce:transition-none" type="submit" [disabled]="submitting">{{ submitting ? 'Invio in corso…' : 'Invia la richiesta' }} <span aria-hidden="true">→</span></button>
+    <small class="mt-2.5 block text-center text-[11px] text-stone-500">I tuoi dati saranno usati solo per rispondere alla richiesta di preventivo.</small>
+  </form>
+</section>

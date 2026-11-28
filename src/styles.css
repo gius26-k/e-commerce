@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-brand-red: #c92f25;
+  --color-brand-red-dark: #a9231b;
+  --color-brand-coral: #ed6a5e;
+  --color-ink: #202124;
+  --color-muted: #77736f;
+  --color-line: #e9e6e3;
+  --color-surface: #f7f6f4;
+  --font-sans: "DM Sans", Arial, sans-serif;
+  --font-display: "Manrope", "DM Sans", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    min-width: 320px;
+    color: var(--color-ink);
+    font-size: 14px;
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 3px solid rgb(201 47 37 / 25%);
+    outline-offset: 3px;
+  }
+}

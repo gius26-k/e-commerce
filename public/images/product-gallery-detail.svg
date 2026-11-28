@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="900" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8f6f2"/>
+      <stop offset="1" stop-color="#e7e3dc"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="275" y1="170" x2="650" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4f2ed"/>
+      <stop offset="1" stop-color="#828987"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h900v640H0z"/>
+  <circle cx="460" cy="320" r="220" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="460" cy="320" r="178" stroke="#d3cec5" stroke-width="2"/>
+  <path d="M315 197h285l69 67v154l-63 63H325l-66-68V265l56-68Z" fill="url(#metal)" stroke="#747b79" stroke-width="8"/>
+  <path d="M364 248h173v142H364z" fill="#303638" stroke="#f6f3eb" stroke-width="8"/>
+  <path d="m458 264-64 77h54l-28 55 95-93h-54l30-39h-33Z" fill="#c92f25"/>
+  <path d="M287 285h58v91h-58zm280 0h65v91h-65z" fill="#c2c3bd" stroke="#f6f3eb" stroke-width="6"/>
+  <circle cx="323" cy="216" r="14" fill="#414746"/>
+  <circle cx="604" cy="216" r="14" fill="#414746"/>
+  <circle cx="323" cy="424" r="14" fill="#414746"/>
+  <circle cx="604" cy="424" r="14" fill="#414746"/>
+  <path d="M92 552h716" stroke="#c9c4bb" stroke-width="2"/>
+  <rect x="352" y="506" width="216" height="37" rx="18.5" fill="#fff" fill-opacity=".85"/>
+  <text x="460" y="530" fill="#67625c" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="middle">VISTA DETTAGLIO</text>
+</svg>

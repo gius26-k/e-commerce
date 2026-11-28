@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 750" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="900" y1="0" x2="900" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#343331"/>
+      <stop offset=".62" stop-color="#242729"/>
+      <stop offset="1" stop-color="#16191b"/>
+    </linearGradient>
+    <linearGradient id="trailer" x1="626" y1="313" x2="1287" y2="547" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dedad3"/>
+      <stop offset=".55" stop-color="#b9b8b2"/>
+      <stop offset="1" stop-color="#888d8c"/>
+    </linearGradient>
+    <linearGradient id="cab" x1="1281" y1="351" x2="1588" y2="572" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d94a3f"/>
+      <stop offset="1" stop-color="#9d241e"/>
+    </linearGradient>
+    <linearGradient id="road" x1="900" y1="560" x2="900" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#242729"/>
+      <stop offset="1" stop-color="#101214"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(462 0 0 170 1300 555)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c92f25" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#c92f25" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="lines" width="72" height="72" patternTransform="skewX(-25)" patternUnits="userSpaceOnUse">
+      <path d="M71.5 0v72" stroke="#fff" stroke-opacity=".025"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1800v750H0z"/>
+  <path fill="url(#lines)" d="M0 0h1800v750H0z"/>
+  <circle cx="1482" cy="191" r="250" fill="#fff" fill-opacity=".025"/>
+  <path d="m0 445 125-72 139 51 142-92 131 93 164-76 147 74 157-121 138 92 152-83 160 101 145-57v172H0V445Z" fill="#161a1c" fill-opacity=".7"/>
+  <path d="M0 523c281-39 476-46 745-9 294 40 643 37 1055-30v266H0V523Z" fill="url(#road)"/>
+  <ellipse cx="1300" cy="570" fill="url(#glow)" rx="462" ry="170"/>
+  <path d="M582 273h663c22 0 40 18 40 40v227H582V273Z" fill="url(#trailer)"/>
+  <path d="M615 305h631v203H615z" fill="#fff" fill-opacity=".12"/>
+  <path d="M650 337h529" stroke="#fff" stroke-opacity=".2" stroke-width="2"/>
+  <path d="M651 476h529" stroke="#717776" stroke-opacity=".26" stroke-width="2"/>
+  <path d="M1268 337h58l75 86 90 23 43 47v47h-306V337Z" fill="url(#cab)"/>
+  <path d="M1339 360h61l61 74h-122v-74Z" fill="#252d30" stroke="#e9e5de" stroke-opacity=".5" stroke-width="4"/>
+  <path d="M1478 447h53l48 46v13h-100v-59Z" fill="#ece6d8" fill-opacity=".88"/>
+  <path d="M1278 507h300v20h-300z" fill="#75221e"/>
+  <path d="M572 518h1000" stroke="#d0ccc5" stroke-opacity=".36" stroke-width="5"/>
+  <path d="M664 526h883" stroke="#141719" stroke-opacity=".9" stroke-width="15"/>
+  <circle cx="771" cy="542" r="49" fill="#101214" stroke="#858987" stroke-width="8"/>
+  <circle cx="771" cy="542" r="20" fill="#777d7c"/>
+  <circle cx="771" cy="542" r="7" fill="#292d2f"/>
+  <circle cx="1361" cy="542" r="49" fill="#101214" stroke="#858987" stroke-width="8"/>
+  <circle cx="1361" cy="542" r="20" fill="#777d7c"/>
+  <circle cx="1361" cy="542" r="7" fill="#292d2f"/>
+  <circle cx="1509" cy="542" r="49" fill="#101214" stroke="#858987" stroke-width="8"/>
+  <circle cx="1509" cy="542" r="20" fill="#777d7c"/>
+  <circle cx="1509" cy="542" r="7" fill="#292d2f"/>
+  <path d="M0 642h1800" stroke="#fff" stroke-opacity=".11" stroke-width="2"/>
+  <path d="M92 696h178m88 0h178m88 0h178" stroke="#f4eee8" stroke-opacity=".25" stroke-width="6" stroke-linecap="round"/>
+</svg>
