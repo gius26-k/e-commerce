@@ -86,10 +86,10 @@ export default {
   assets: {
     "index.csr.html": {size: 9374, hash: "2b2f081aafa31a96", text: () => import("./assets-chunks/index.csr.html.mjs").then(m => m.default)},
     "index.server.html": {size: 1200, hash: "14dd09e7979f5e14", text: () => import("./assets-chunks/index.server.html.mjs").then(m => m.default)},
-    "index.html": {size: 59379, hash: "a84004c7588af429", text: () => import("./assets-chunks/index.html.mjs").then(m => m.default)},
-    "contatti/index.html": {size: 30903, hash: "1f0f51d9fb55d94b", text: () => import("./assets-chunks/contatti/index.html.mjs").then(m => m.default)},
-    "categorie/index.html": {size: 38583, hash: "3e3e2496e5b81710", text: () => import("./assets-chunks/categorie/index.html.mjs").then(m => m.default)},
-    "chi-siamo/index.html": {size: 31370, hash: "779fb035a1f8cf93", text: () => import("./assets-chunks/chi-siamo/index.html.mjs").then(m => m.default)},
-    "marchi/index.html": {size: 33428, hash: "bcf0a9eb12b7dcb5", text: () => import("./assets-chunks/marchi/index.html.mjs").then(m => m.default)}
+    "contatti/index.html": {size: 30903, hash: "2d29b2725779caab", text: () => import("./assets-chunks/contatti/index.html.mjs").then(m => m.default)},
+    "categorie/index.html": {size: 38583, hash: "e31b63f4b7d7779d", text: () => import("./assets-chunks/categorie/index.html.mjs").then(m => m.default)},
+    "index.html": {size: 59379, hash: "12b64cb1db3df931", text: () => import("./assets-chunks/index.html.mjs").then(m => m.default)},
+    "chi-siamo/index.html": {size: 31370, hash: "0b26174fff326f38", text: () => import("./assets-chunks/chi-siamo/index.html.mjs").then(m => m.default)},
+    "marchi/index.html": {size: 33428, hash: "dcfe62363444340f", text: () => import("./assets-chunks/marchi/index.html.mjs").then(m => m.default)}
   },
 };
